@@ -1,0 +1,1 @@
+{"horizon":80,"revoke_at":30,"ttl":8,"seed_start":1000,"seeds":30,"outages":[0,20],"cache_intervals":[10],"severities":[0,1],"conflicts":[0],"depths":[3],"bootstrap":1000}

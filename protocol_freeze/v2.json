@@ -1,0 +1,19 @@
+{
+  "status": "FROZEN_AWAITING_REVIEW_DO_NOT_RUN",
+  "created_utc": "2026-11-10T18:14:02.247748+00:00",
+  "sha256": {
+    "docs/CONFIRMATORY_PROTOCOL_V2.md": "3a4c36e911617e939b09c77922e4f1e3efa0eb87dc000c8ff92b64437bc1aabb",
+    "experiments/confirmatory_v2_design.json": "5521eb0da0558bc5dea1aab3b49b072b8517fdfd4a83e0c1574e546279611ae3",
+    "consentfault/__init__.py": "8c31d6f379c2bdc6b638ba1101e8e1d06007eaef32cf143aa648b4c54aa2c0f9",
+    "consentfault/cli.py": "35bf5cb9d5aa865122c53a899456397643e7edcee036f41d2d69a86136cb197b",
+    "consentfault/core.py": "e866cc98933d910936c984b69c82a777670f54da2f0d6355e07447f0f493e52c",
+    "consentfault/experiment.py": "2048c02a44c316163e971c6516a9246047aca82b135c3e743cc57eded983315c",
+    "consentfault/lineage.py": "5770f427b76acd8b6fdacf2c3d8a3d50bfe83721da856c72a2d31b8e230f744b",
+    "consentfault/media.py": "e283dc3e4d12f9405236e7c732efcbc9c301b53629bd6dcfa2c3bf66a352ef8b",
+    "consentfault/metrics.py": "354166a58bff249dd9edce1803cf063c9cb2b5e8015a1d1a5a42cec648893245",
+    "consentfault/verification.py": "451593297d4d9eae240c4dbd24c67258d6e52dfb6ef1ee73208dd0defdb6f7c0",
+    "tests/test_core.py": "c11eef2ce577e66f779bbc2f003444daae6488a8d33234c7fa0305995afbce01",
+    "tests/test_pipeline.py": "811ec2619870c4e4d59503411a5e93607057cce31ff62258b15a001a9e887471",
+    "tests/test_revision.py": "214aa0f46eed9cd0faea125d97a59d3371afad11df13c27034ed3a4b465c6c0b"
+  }
+}

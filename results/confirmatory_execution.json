@@ -1,0 +1,8 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "config_sha256": "60e004aafe159822a45887b16b2aef407a815b2d7eb9e475b90df5dce4a5eec1",
+  "run_rows": 600,
+  "decision_rows": 48000,
+  "note": "Wall timing is nondeterministic; all decision fields deterministic. Synthetic link loss is independent of measured pixel similarity."
+}

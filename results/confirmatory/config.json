@@ -1,0 +1,25 @@
+{
+  "bootstrap": 1000,
+  "cache_intervals": [
+    10
+  ],
+  "conflicts": [
+    0
+  ],
+  "depths": [
+    3
+  ],
+  "horizon": 80,
+  "outages": [
+    0,
+    20
+  ],
+  "revoke_at": 30,
+  "seed_start": 1000,
+  "seeds": 30,
+  "severities": [
+    0,
+    1
+  ],
+  "ttl": 8
+}

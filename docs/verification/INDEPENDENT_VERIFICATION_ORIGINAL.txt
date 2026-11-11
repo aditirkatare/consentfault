@@ -1,0 +1,78 @@
+# CONSENTFAULT — Independent verification of research package
+
+**Review date:** 10 November 2026  
+**Input:** `CONSENTFAULT_Research_Package.zip` supplied in the conversation  
+**Scope:** Code and artifact inspection, direct unit/integration test execution, smaller-sweep independent reproduction, and consistency checks on retained main-sweep CSV data. All commands executed on Linux/Python 3.13.5. This is not a peer review, a full novelty audit, an external preregistration, or a Windows compatibility test.
+
+## Overall verdict
+
+**Working exploratory research prototype; not publication-ready.** Source code, documentation, tests, and generated experimental results are present. The candidate contribution is a benchmark of joint stale-consent and incomplete-lineage observations, **not** a new cryptographic primitive, C2PA implementation, or reliable control over unobservable copies.
+
+This ZIP contains **no `.git` directory or GitHub remote URL**. It is a source-package snapshot, not evidence of a published GitHub repository.
+
+## Verification performed
+
+| Check | Outcome | Qualification |
+|---|---|---|
+| Package structure | PASS | Python package, two JSON configs, tests, 20-entry novelty audit, main and holdout results, PDF/report and briefs found |
+| Test suite | PASS | `python -m unittest discover -s tests -v` returned **26/26 passing** on Python 3.13.5; 2 ResourceWarnings about unclosed test-file handles |
+| Internal precommitment hashes | PASS | All 7 recorded SHA-256 values match the corresponding current protocol/config/source files. These local hashes do **not** independently establish when the precommitment occurred. |
+| Reduced fresh-seed holdout | PASS | `python -m consentfault.cli --config experiments/confirmatory.json --out /mnt/data/CONSENTFAULT_review/independent-confirmatory` succeeded: **600 policy-runs / 48,000 decisions**. Every decision record, media record, paired contrast, and configuration matched the bundled data. The 600 per-run `decision_ns` timings and 5 timing-related summary rows differed as expected by machine. |
+| Main results structural checks | PASS | Stored files contain **16,200 policy-runs / 1,296,000 decisions**; one policy per paired run as configured. Row-level unauthorized-acceptance counts, legitimate-rejection counts and indeterminate counts agree between `decisions.csv` and `runs.csv` (0 mismatches). Published policy macro means agree with supplied summary. |
+| Main full-sweep independent rerun | NOT COMPLETE | A separate rerun was attempted but exceeded a 200-second command execution limit. The first 1,000 decision records of the incomplete rerun match the bundled original. The full 1.296-million-decision execution is not independently reverified end-to-end. |
+| Windows 11 / 16GB target | NOT TESTED | The package documents Windows instructions, but no Windows execution is evidenced. |
+| Actual C2PA / CAWG interoperability | NOT IMPLEMENTED | The package expressly does not claim conformance. |
+
+**Recorded independent environment:** Python 3.13.5, cryptography 46.0.4, Pillow 12.3.0, NumPy 2.3.5, Matplotlib 3.10.8. Holdout runtime about 7.8 seconds and peak reported RSS about 136,076 KB in this Linux environment. The main-sweep timeout is an execution-resource limitation, not a failing unit test.
+
+## Reported exploratory findings — validated against saved summary and raw-file structure
+
+| Policy | Unauthorized acceptance | Legitimate use withheld |
+|---|---:|---:|
+| Static | 60.67% | 0.00% |
+| Cached | 40.95% | 0.00% |
+| Online | 12.13% | 6.67% |
+| Lease | 10.21% | 31.11% |
+| Guarded | 0.83% | 57.65% |
+
+These are **seed-cluster, condition-macro** estimates from the project's model, not internet-scale effectiveness estimates. The guard can reduce unauthorized acceptance substantially *when a missing-lineage signal is trustworthy*, at substantial availability cost. The bundled sensitivity analysis shows guard failure when an omission is hidden (severe-omission cell: 69.33% unauthorized acceptance with no gap signal versus 0% with disclosed gaps).
+
+## Methodological risks and corrections needed
+
+### High priority
+
+1. **Revocation-learning versus nonacceptance:** `enforcement_latency` is calculated as stable nonacceptance after the scheduled root revocation. This counts **expiry at time 70** and already-known independent denial as though they stopped post-revocation acceptance. For example, static policy can report latency 40 without ever learning the root was revoked. All main-sweep runs have `latency_censored=0` because eventual expiry or known denial prevents acceptance by the end of the horizon. Add separate metrics for (a) receipt/validation of the revocation, (b) first explicit revocation-caused denial, and (c) total nonacceptance. Treat never-learned cases as censored on the revocation-learning endpoint.
+2. **Optimistic gap signal:** The intervention receives a Boolean `complete` flag, but the model does not show how an untrusted verifier can reliably obtain that flag. In the current sweep any synthetic omission removes the **root reference** while a disclosed flag tells guarded to withhold. A fully hidden missing root defeats the guard. Evaluate detectability, falsified completeness claims, partial branches, and multi-parent composites separately.
+3. **Uncalibrated provenance-loss model:** Link omission probability is set to `0.6 × severity` independently of the actual crop/resize/JPEG pilot. The image experiment uses synthetic shapes and a simple average hash; it cannot justify a real-world relation between transformations and provenance loss. Keep the two studies separate until calibrated using appropriate licensed media and provenance-recovery methods.
+4. **No independently preregistered confirmatory study:** Main study is explicitly exploratory, and the holdout was internally precommitted after pilot inspection. Before strong inferential claims, externally freeze a revised design with untouched seeds/media and meaningful nonstructural hypotheses.
+
+### Medium priority
+
+5. The `decide()` entry point expects previously verified records; it does not itself verify signatures, required-record completeness or authority trust. The simulator validates signatures on retrieval under its own generated authority keys, which is not a production trust model.
+6. Present evaluation uses chain-derived data; graph support for multiple parents is unit tested but not included in the main experimental sweep. Purpose, regrant, expiration and conflicts are only partly covered by the configured conditions.
+7. Existing sampling and bootstrap intervals describe variability under the fixed simulator, not uncertainty about modelling assumptions. The decisive guarded-versus-lease direction is partly true by design. Add adverse/negative baselines and nontrivial comparator policies.
+8. Privacy uses query counts and response sizes as proxies; no private-information inference attack or differential-privacy measurement is performed. Timing excludes signature/network verification.
+9. The 20-item novelty audit is honest about being provisional, with multiple papers only reviewed at abstract level. Complete close-overlap full-text inspection, especially usage-control and policy composition, before asserting a research gap.
+10. Test hygiene: close file objects in `tests/test_pipeline.py`. Publication/repo hygiene: add a license choice, `.gitignore`, CI testing, pinned reproducibility environment, and clear distribution plan for the large raw results files before publishing.
+
+## Phase-gate assessment
+
+- **Phase 0: Conditional / not cleared.** Targeted 20-item prior-work audit exists; full-text overlap analysis remains incomplete.
+- **Phase 1: Exploratory design available; preregistered confirmation not cleared.** Threat model and oracle are documented, but the main protocol was not locked ahead of running it.
+- **Phase 2: Core Python prototype verified on Linux.** Actual tests passed; Windows execution and standards interoperability not verified.
+- **Phase 3: Exploratory results supported; independent holdout reproduced.** Full main sweep not independently rerun and real-world validation not established.
+- **Phase 4: Draft artifacts present.** Research/report briefs exist, but they are not yet evidence of a publishable scholarly result.
+
+## Recommended immediate sequence
+
+**Do not add a frontend yet.** First correct and test the revocation-latency endpoint, expand undetectable/partial-lineage and multi-parent experimental conditions, separate completeness detection from consent authorization, rerun matched baselines, and preserve the pilot as an explicitly exploratory benchmark. After completing the prior-work audit, lock a *new* confirmatory protocol before collecting its results. Finally execute Windows checks and prepare GitHub release hygiene. Publishing the existing snapshot may be reasonable if it is plainly labeled *exploratory v0.1*, with limitations prominent.
+
+## Commands actually executed during review
+
+```bash
+python -m unittest discover -s tests -v
+python -m consentfault.cli --config experiments/confirmatory.json --out /mnt/data/CONSENTFAULT_review/independent-confirmatory
+python -m consentfault.cli --config experiments/main.json --out /mnt/data/CONSENTFAULT_review/independent-main  # attempted; 200-second execution limit reached
+```
+
+A Python CSV cross-check compared `results/main/decisions.csv` against `results/main/runs.csv`, and a holdout comparison checked saved output against the newly generated holdout. No GitHub push was attempted and no source files from the supplied project were changed.

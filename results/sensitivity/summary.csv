@@ -1,0 +1,7 @@
+gap_disclosed,policy,unauthorized_rate,withheld
+True,online,0.6933333333333334,0.0
+True,lease,0.6933333333333334,0.0
+True,guarded,0.0,0.8666666666666667
+False,online,0.6933333333333334,0.0
+False,lease,0.6933333333333334,0.0
+False,guarded,0.6933333333333334,0.0

@@ -1,0 +1,123 @@
+{
+  "media": [
+    {
+      "severity": "0",
+      "depth": "1",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 1,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "0",
+      "depth": "2",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 1,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "0",
+      "depth": "3",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 1,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "0.5",
+      "depth": "1",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 0.02,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "0.5",
+      "depth": "2",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 0,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "0.5",
+      "depth": "3",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 0,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "1",
+      "depth": "1",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 0,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "1",
+      "depth": "2",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 0,
+      "hash_false_positive_rate": 0
+    },
+    {
+      "severity": "1",
+      "depth": "3",
+      "n_positive": 50,
+      "n_negative": 50,
+      "exact_recall": 0,
+      "hash_recall": 0,
+      "hash_false_positive_rate": 0
+    }
+  ],
+  "hidden": [
+    {
+      "gap_disclosed": "True",
+      "policy": "online",
+      "unauthorized_rate": 0.6933333333333334,
+      "withheld": 0.0
+    },
+    {
+      "gap_disclosed": "True",
+      "policy": "lease",
+      "unauthorized_rate": 0.6933333333333334,
+      "withheld": 0.0
+    },
+    {
+      "gap_disclosed": "True",
+      "policy": "guarded",
+      "unauthorized_rate": 0.0,
+      "withheld": 0.8666666666666667
+    },
+    {
+      "gap_disclosed": "False",
+      "policy": "online",
+      "unauthorized_rate": 0.6933333333333334,
+      "withheld": 0.0
+    },
+    {
+      "gap_disclosed": "False",
+      "policy": "lease",
+      "unauthorized_rate": 0.6933333333333334,
+      "withheld": 0.0
+    },
+    {
+      "gap_disclosed": "False",
+      "policy": "guarded",
+      "unauthorized_rate": 0.6933333333333334,
+      "withheld": 0.0
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "sources": [
+    {
+      "id": "poehls",
+      "url": "https://henrich.poehls.com/papers/2008_Poehls_RevocableExpressionOfConsent_ICICS2008.pdf",
+      "retrieved_date": "2026-11-10",
+      "sha256": "bd10278342155fa1dc1352fa24ed5e5e5d4e72e04bb18b8f890da8a8f4e4b085",
+      "bytes": 272785,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "concert",
+      "url": "https://henrich.poehls.com/papers/2008_poehls_GI-Sicherheit_Concert-Content-revocation-using-certificates.pdf",
+      "retrieved_date": "2026-11-10",
+      "sha256": "52d81d54f213fc5d934a1a021e5386b45cff0513d649d048d382b51a01d1e5c1",
+      "bytes": 394585,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "sticky",
+      "url": "https://fpf.org/wp-content/uploads/2021/05/Sticky-Policies-An-Approach-for-Privacy-Management-across-Multiple-Parties.pdf",
+      "retrieved_date": "2026-11-10",
+      "sha256": "4afc59462d83529df992c1718e503768bfd53a146f123f40641256720191ef57",
+      "bytes": 335258,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "ucon",
+      "url": "https://www.profsandhu.com/cs6393_s20/UCON-2004.pdf",
+      "retrieved_date": "2026-11-10",
+      "sha256": "57cd66c92f1d6dda763d42a3e247a7169b560721f765473aa679ab7be2f7768d",
+      "bytes": 518605,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "leases",
+      "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15712-s12/www/papers/gray89.pdf",
+      "retrieved_date": "2026-11-10",
+      "sha256": "edc3239dd2b8ec3ae2999d89f0b8a8a0bf21354e5037ba4f18c09be4c3dd16c7",
+      "bytes": 1130977,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "zanzibar",
+      "url": "https://storage.googleapis.com/gweb-research2023-media/pubtools/5068.pdf",
+      "retrieved_date": "2026-11-10",
+      "sha256": "cd514fbdf07b1f96f9b32304c4bff62e9c1f048626439c9dd2c881bc09549801",
+      "bytes": 337342,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "dino",
+      "url": "https://arxiv.org/html/2503.11195v1",
+      "retrieved_date": "2026-11-10",
+      "sha256": "4464d2cfa002523bc3f9d56828b0e46babe6bc5ccbb66d3b043435863769ed2f",
+      "bytes": 320533,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "lineage",
+      "url": "https://arxiv.org/html/2506.23707v1",
+      "retrieved_date": "2026-11-10",
+      "sha256": "bbc36466ec863cdb4fb33e729880cb0f3ceb1bd3b514ca208e3034292bb1bd1a",
+      "bytes": 392379,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "webrevocation",
+      "url": "https://arxiv.org/html/2411.15414v1",
+      "retrieved_date": "2026-11-10",
+      "sha256": "6cbd023b4fdbdbc229ac3493171795cb670535977a3576ca66b18895bf8e3932",
+      "bytes": 302321,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "cawg",
+      "url": "https://cawg.io/consent/1.0-draft%2Binitial-version/",
+      "retrieved_date": "2026-11-10",
+      "sha256": "388192adda23b9642b60db77dc165206719137e4a998323cb240a3888f67d74a",
+      "bytes": 37947,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "odrl",
+      "url": "https://www.w3.org/TR/odrl-model/",
+      "retrieved_date": "2026-11-10",
+      "sha256": "af187a2c26b2429a579039403f34d9a5d5f29a1e01019662043068fa1ca2beaa",
+      "bytes": 181875,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "xacml",
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "retrieved_date": "2026-11-10",
+      "sha256": "ffdb7f6736c0d27721b3dfd988ef540aa7ee2178a597223ff329f95c10385d34",
+      "bytes": 1237454,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    },
+    {
+      "id": "introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+      "retrieved_date": "2026-11-10",
+      "sha256": "8c36ce5246215c16fac436fafda277ee0638566b7610aa5cc6673388009445d7",
+      "bytes": 46520,
+      "review_scope": "See FULL_TEXT_REVIEW.md; retrieval does not imply exhaustive or independent validation"
+    }
+  ],
+  "not_redistributed": "Source documents remain temporary; only original review notes and byte hashes included.",
+  "access_issues": [
+    "Initial HTML extraction failed because bs4 was unavailable; corrected with stdlib HTMLParser.",
+    "Initial UCON URL HTTP 406; author teaching mirror succeeded.",
+    "USENIX Zanzibar HTTP 403 and initial MIT mirror 404; Google Research PDF succeeded.",
+    "Wagner direct KSP HTTP 403; relevant full-text sections accessed through web retrieval."
+  ]
+}

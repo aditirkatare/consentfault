@@ -1,0 +1,1 @@
+{"study_type":"exploratory_verification","seeds":[200,201,202],"topologies":["chain","merge","diamond"],"modes":["complete","partial","false_complete","hidden","false_incomplete","missing_branch"],"outages":[0,10],"cache_intervals":[1,6],"conflicts":[false,true]}

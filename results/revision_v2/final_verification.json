@@ -1,0 +1,23 @@
+{
+  "original_result_files_unchanged": 30,
+  "frozen_hashes_verified": 13,
+  "tests": 54,
+  "new_confirmatory_outcomes": false,
+  "main_rerun": false,
+  "changed_original_paths": [
+    "README.md",
+    "consentfault/experiment.py",
+    "consentfault/cli.py",
+    "docs/RESEARCH_PLAN.md",
+    "docs/THREAT_MODEL.md",
+    "docs/FACULTY_BRIEF.md",
+    "docs/ALGORITHMS.md",
+    "docs/LIMITATIONS.md",
+    "docs/AI_GOVERNANCE_BRIEF.md",
+    "docs/NOVELTY_AUDIT.md",
+    "docs/TECHNICAL_REPORT.md",
+    "docs/RESULTS.md",
+    "tests/test_pipeline.py"
+  ],
+  "included_files_before_manifest": 93
+}

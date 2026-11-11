@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-11-10T14:49:45.589949+00:00",
+  "sha256": {
+    "docs/PROSPECTIVE_PROTOCOL.md": "abaeac77f360f1171cc8548b4b4c6f82c6f41ed041f4757645c33586aa795f4a",
+    "experiments/confirmatory.json": "8cab5f3fdb6afe2cdcceb3706750c417183d173154e826264d6ffd031144dfcc",
+    "consentfault/__init__.py": "8c31d6f379c2bdc6b638ba1101e8e1d06007eaef32cf143aa648b4c54aa2c0f9",
+    "consentfault/cli.py": "4db1d09c8df18d955cd3f8db6593dff488ed9316945e7a50c5fb6fda1ba4e821",
+    "consentfault/core.py": "e866cc98933d910936c984b69c82a777670f54da2f0d6355e07447f0f493e52c",
+    "consentfault/experiment.py": "a02b193848a75561ac91b67cea26156135222c61f684c7b3c9eaee8e2d34de02",
+    "consentfault/media.py": "e283dc3e4d12f9405236e7c732efcbc9c301b53629bd6dcfa2c3bf66a352ef8b"
+  }
+}

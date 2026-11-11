@@ -1,0 +1,9 @@
+{
+  "study_type": "exploratory_verification",
+  "policy_runs": 3264,
+  "decisions": 78336,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "config_sha256": "4bab1b33fa43f12b49e0de94dee6496c087f592d1ab9d1db5a138028909cfd46",
+  "media_evaluated": false
+}

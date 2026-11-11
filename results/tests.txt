@@ -1,0 +1,37 @@
+test_conflict (test_core.CoreTests.test_conflict) ... ok
+test_determinism (test_core.CoreTests.test_determinism) ... ok
+test_expiry (test_core.CoreTests.test_expiry) ... ok
+test_future (test_core.CoreTests.test_future) ... ok
+test_graph (test_core.CoreTests.test_graph) ... ok
+test_guard_reduces_to_lease (test_core.CoreTests.test_guard_reduces_to_lease) ... ok
+test_hash (test_core.CoreTests.test_hash) ... ok
+test_hidden_link_online_failure (test_core.CoreTests.test_hidden_link_online_failure) ... ok
+test_invalid_config (test_core.CoreTests.test_invalid_config) ... ok
+test_lease_boundary (test_core.CoreTests.test_lease_boundary) ... ok
+test_monotonic (test_core.CoreTests.test_monotonic) ... ok
+test_no_evidence (test_core.CoreTests.test_no_evidence) ... ok
+test_no_fault_online (test_core.CoreTests.test_no_fault_online) ... ok
+test_online_partition (test_core.CoreTests.test_online_partition) ... ok
+test_partial (test_core.CoreTests.test_partial) ... ok
+test_purpose_domain (test_core.CoreTests.test_purpose_domain) ... ok
+test_regrant (test_core.CoreTests.test_regrant) ... ok
+test_revoke_boundary (test_core.CoreTests.test_revoke_boundary) ... ok
+test_signature (test_core.CoreTests.test_signature) ... ok
+test_synthetic (test_core.CoreTests.test_synthetic) ... ok
+test_tamper (test_core.CoreTests.test_tamper) ... ok
+test_transform (test_core.CoreTests.test_transform) ... ok
+test_undisclosed_gap (test_core.CoreTests.test_undisclosed_gap) ... ok
+test_unknown_parent (test_core.CoreTests.test_unknown_parent) ... ok
+test_wrong_key (test_core.CoreTests.test_wrong_key) ... ok
+test_artifacts_and_denominators (test_pipeline.PipelineTest.test_artifacts_and_denominators) ... /workspace/scratch/bcac40ae006c/tests/test_pipeline.py:11: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpggk_i4rc/runs.csv' mode='r' encoding='UTF-8'>
+  for r in csv.DictReader(open(Path(d)/'runs.csv')):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/scratch/bcac40ae006c/tests/test_pipeline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpggk_i4rc/decisions.csv' mode='r' encoding='UTF-8'>
+  self.assertEqual(len(list(csv.DictReader(open(Path(d)/'decisions.csv')))),150)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 1.270s
+
+OK
